@@ -1,11 +1,14 @@
 ## Installation
-1. []()
-1. []()
+1. [Java | How to install OpenJDK 15 on Windows 10](https://youtu.be/KaUeS5bwvCw)
+1. [How to install IntelliJ IDEA on Windows 10 and test a Java Program](https://youtu.be/VwCma5_RKJE)
 1. [Git | How to install git on Windows](https://youtu.be/P1bh5qS63qQ)
 
 ## Basic
-1. []()
-1. []()
+1. [Java | Two (2) simple examples for i++ and ++i](https://youtu.be/gshYOkYfh1Y)
+1. [Java | Getting user input using 'Scanner' class](https://youtu.be/laOtr6GYXDg)
+1. [Java | Creating simple static methods (functions)](https://youtu.be/BzhIeAx6-j8)
+1. [Java | static vs local variable](https://youtu.be/11o8vpvP5NU)
+1. [Java | Method with parameter](https://youtu.be/3BHTZn7E8og)
 1. [New 'switch' expressions in Java 14 | A simple example](https://youtu.be/YERtZf1KpX4)
 1. []()
 1. [Intro | How to add and remove data from ArrayList in Java](https://youtu.be/pF28EcPzjK0)
@@ -14,6 +17,7 @@
 1. [How to create a new file in Java using 'File' Class](https://youtu.be/zwfgzai1idk)
 1. [How to write texts into a file in Java using 'FileWriter' Class](https://youtu.be/KsZrlGXDC5E)
 1. [How to read texts from a file in Java using 'FileReader' Class](https://youtu.be/NmZXQoaP6HA)
+1. [Java IO | How to write & read multiple objects from a file](https://youtu.be/l__bi60QeBU)
 1. [Java Exception with simple examples| InterruptedException ArithmeticException InputMismatchException](https://youtu.be/q49UtIDL7ps)
 1. [Java Exception | Legal and illegal in try..catch..finally](https://youtu.be/Rk6tDzB_efg)
 1. [Java Exception | "throw" keyword](https://youtu.be/elQHRzHvdAo)
@@ -46,3 +50,4 @@
 
 ## Maven
 1. [Error:java: error: release version 5 not supported](https://youtu.be/3S2bc_a2mPQ)
+1. [Java | How to create a jar file with Maven](https://youtu.be/srG6YkCZAr8)
