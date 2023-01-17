@@ -4,6 +4,7 @@
 1. [Git | How to install git on Windows](https://youtu.be/P1bh5qS63qQ)
 
 ## Basic
+1. [What is Java Bytecode?](https://youtu.be/aK0oqxhJOKY)
 1. [Java | Two (2) simple examples for i++ and ++i](https://youtu.be/gshYOkYfh1Y)
 1. [Java | Getting user input using 'Scanner' class](https://youtu.be/laOtr6GYXDg)
 1. [Java | Creating simple static methods (functions)](https://youtu.be/BzhIeAx6-j8)
